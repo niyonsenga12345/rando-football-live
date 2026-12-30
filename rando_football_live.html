@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="rw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071426">
+<title>RANDO FOOTBALL LIVE</title>
+<style>
+:root{--bg:#071426;--panel:#10223a;--panel2:#142b47;--text:#f4f7fb;--muted:#9eb0c6;--green:#20d18b;--line:#25405d;--gold:#ffc857}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(160deg,#071426,#0b1b30 60%,#071426);color:var(--text);font-family:Arial,Helvetica,sans-serif}
+header{padding:22px max(18px,calc((100% - 1100px)/2));display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#071426eF;position:sticky;top:0;z-index:3}
+.brand{font-weight:900;letter-spacing:.5px;font-size:20px}.brand span{color:var(--green)}.live-pill{font-size:12px;color:#061b14;background:var(--green);padding:7px 11px;border-radius:20px;font-weight:800}
+main{max-width:1100px;margin:auto;padding:26px 18px 60px}.hero{padding:27px;border:1px solid var(--line);border-radius:20px;background:radial-gradient(circle at 90% 10%,#1b805b55,transparent 34%),linear-gradient(120deg,#102b45,#102039);margin-bottom:22px}
+.hero h1{font-size:clamp(27px,5vw,43px);margin:0 0 9px}.hero p{color:var(--muted);margin:0;line-height:1.5}
+.notice{margin-top:16px;color:#ffe4a6;font-size:12px;background:#5b421b55;border:1px solid #85632c;padding:10px 12px;border-radius:10px}
+.tabs{display:flex;gap:8px;overflow:auto;margin:18px 0}.tab{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:11px 16px;border-radius:11px;font-weight:700;white-space:nowrap;cursor:pointer}.tab.active{background:var(--green);color:#062016;border-color:var(--green)}
+.layout{display:grid;grid-template-columns:1.6fr 1fr;gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px;margin-bottom:16px}.card h2{font-size:17px;margin:0 0 15px}.match{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:10px;padding:15px 0;border-top:1px solid var(--line)}.team{font-weight:700;font-size:14px}.team:last-child{text-align:right}.score{text-align:center;font-weight:900;font-size:19px;min-width:74px}.time{display:block;font-size:10px;color:var(--muted);font-weight:600;margin-top:4px}.tag{display:inline-block;color:var(--green);font-size:10px;font-weight:900;letter-spacing:.5px;margin-bottom:5px}.league{color:var(--muted);font-size:12px;margin-bottom:4px}.rowline{display:flex;justify-content:space-between;padding:10px 0;border-top:1px solid var(--line);font-size:13px}.muted{color:var(--muted)}.empty{color:var(--muted);line-height:1.6;font-size:14px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}
+@media(max-width:700px){header{padding:16px}.layout{grid-template-columns:1fr}.hero{padding:21px}.card{padding:15px}}
+</style>
+</head>
+<body>
+<header><div class="brand">RANDO <span>FOOTBALL LIVE</span></div><div class="live-pill">● FOOTBALL HUB</div></header>
+<main>
+<section class="hero">
+<h1>Umupira w'amaguru, <span style="color:var(--green)">igihe cyose.</span></h1>
+<p>Kurikirana imikino, ibisubizo, uko amakipe ahagaze n'amakuru y'umupira w'amaguru.</p>
+<div class="notice">Icyitonderwa: iyi ni verisiyo y'ibanze. Imibare igaragara hano ni urugero, si ibisubizo bya LIVE. Tuzayihuza na serivisi y'amakuru y'imikino kugira ngo ibe nyayo.</div>
+</section>
+<nav class="tabs">
+<button class="tab active" data-tab="matches">Imikino</button>
+<button class="tab" data-tab="tables">Uko amakipe ahagaze</button>
+<button class="tab" data-tab="news">Amakuru</button>
+</nav>
+<div class="layout">
+<section>
+<div class="card" id="matches">
+<h2>Imikino n'ibisubizo</h2>
+<div class="league">PREMIER LEAGUE · URUGERO</div>
+<div class="match"><div class="team">Arsenal</div><div class="score">2 - 1<span class="time">YARANGIYE</span></div><div class="team">Chelsea</div></div>
+<div class="league">LA LIGA · URUGERO</div>
+<div class="match"><div class="team">Real Madrid</div><div class="score">1 - 1<span class="time">YARANGIYE</span></div><div class="team">Barcelona</div></div>
+<div class="league">SERIE A · URUGERO</div>
+<div class="match"><div class="team">Inter</div><div class="score">— : —<span class="time">IRATEGEREZWA</span></div><div class="team">Juventus</div></div>
+</div>
+<div class="card" id="tables" hidden>
+<h2>Uko amakipe ahagaze</h2><p class="empty">Urutonde rwa shampiyona ruzagaragara hano tumaze guhuza urubuga na serivisi itanga amakuru y'imikino agezweho.</p>
+</div>
+<div class="card" id="news" hidden>
+<h2>Amakuru y'umupira</h2><p class="empty">Amakuru mashya, transfers n'ibyavuzwe n'amakipe bizajya bishyirwa hano.</p>
+</div>
+</section>
+<aside>
+<div class="card"><h2>Shampiyona zikurikiranwa</h2>
+<div class="rowline"><span>🏴 Premier League</span><b>ENG</b></div>
+<div class="rowline"><span>🇪🇸 La Liga</span><b>ESP</b></div>
+<div class="rowline"><span>🇮🇹 Serie A</span><b>ITA</b></div>
+<div class="rowline"><span>🇩🇪 Bundesliga</span><b>GER</b></div>
+<div class="rowline"><span>🇫🇷 Ligue 1</span><b>FRA</b></div>
+<div class="rowline"><span>🌍 UEFA Champions League</span><b>UCL</b></div>
+</div>
+<div class="card"><h2>Intego yacu</h2><p class="empty">Kuguha amakuru y'umupira mu Kinyarwanda, mu buryo bworoshye kandi bwihuse.</p></div>
+</aside>
+</div>
+<div class="footer">© 2026 RANDO FOOTBALL LIVE · Urubuga rw'abakunzi b'umupira</div>
+</main>
+<script>
+const tabs=document.querySelectorAll('.tab');
+tabs.forEach(btn=>btn.addEventListener('click',()=>{
+ tabs.forEach(x=>x.classList.remove('active'));btn.classList.add('active');
+ ['matches','tables','news'].forEach(id=>document.getElementById(id).hidden=id!==btn.dataset.tab);
+}));
+</script>
+</body>
+</html>
